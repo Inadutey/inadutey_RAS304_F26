@@ -29,7 +29,7 @@
 
     
       
-        <title>Bill of Materials - RAS 304 Data Sheet Template</title>
+        <title>Motor Driver Subsystem Bill of Materials - RAS 304 Data Sheet Template</title>
       
     
     
@@ -127,7 +127,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Bill of Materials
+              Motor Driver Subsystem Bill of Materials
             
           </span>
         </div>
@@ -644,7 +644,7 @@
   <span class="md-ellipsis">
     
   
-    Bill of Materials
+    Motor Driver Subsystem Bill of Materials
   
 
     
@@ -662,7 +662,7 @@
   <span class="md-ellipsis">
     
   
-    Bill of Materials
+    Motor Driver Subsystem Bill of Materials
   
 
     
@@ -694,24 +694,52 @@
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#bill-of-materials-example-as-table" class="md-nav__link">
+    <nav class="md-nav" aria-label="Overview">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#key-features-of-the-subsystem" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Bill of Materials Example (as Table)
+        Key Features of the Subsystem
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#bill-of-materials-example-as-image" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#design-rationale" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Bill of Materials Example (as Image)
+        Design Rationale
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cost-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cost Summary
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bill-of-materials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bill of Materials
       
     </span>
   </a>
@@ -999,24 +1027,52 @@
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#bill-of-materials-example-as-table" class="md-nav__link">
+    <nav class="md-nav" aria-label="Overview">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#key-features-of-the-subsystem" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Bill of Materials Example (as Table)
+        Key Features of the Subsystem
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#bill-of-materials-example-as-image" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#design-rationale" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Bill of Materials Example (as Image)
+        Design Rationale
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cost-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cost Summary
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bill-of-materials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bill of Materials
       
     </span>
   </a>
@@ -1096,12 +1152,28 @@
   
 
 
-  <h1>Bill of Materials</h1>
+  <h1>Motor Driver Subsystem Bill of Materials</h1>
 
 <h2 id="overview">Overview</h2>
-<p>written context</p>
-<h2 id="bill-of-materials-example-as-table">Bill of Materials Example (as Table)</h2>
-<p><em>Table 1: Bill of materials for the motor control project.</em></p>
+<p>The Bill of Materials (BOM) provides a complete list of the components used in the Motor Driver Subsystem of the Open Field. This subsystem is responsible for controlling the movement of the robot by supplying power to two DC drive motors, regulating voltage for control electronics, processing encoder feedback, and protecting the circuit from electrical faults.</p>
+<p>The design utilizes two 12 V DC gear motors with integrated magnetic encoders, allowing the system to generate motion while monitoring motor speed and rotational position. A PIC18F57Q43 Curiosity Nano development board serves as the subsystem controller, while the FAN8100N dual H-bridge motor driver enables bidirectional motor operation. An LM7805 voltage regulator provides a stable 5 V supply for logic components, and a fast-acting fuse protects the system against overcurrent conditions.</p>
+<p>The BOM table below contains component descriptions, manufacturer information, vendor references, datasheet links, and schematic designators to ensure complete traceability between the subsystem design and its physical implementation.</p>
+<h3 id="key-features-of-the-subsystem">Key Features of the Subsystem</h3>
+<ul>
+<li><strong>Dual DC Motor Control:</strong> Independently drives two geared DC motors used for robotic movement.</li>
+<li><strong>Encoder Feedback Integration:</strong> Supports motor speed and position monitoring through magnetic encoders.</li>
+<li><strong>Microcontroller-Based Operation:</strong> Uses a PIC18F57Q43 Curiosity Nano to execute motor control and feedback processing.</li>
+<li><strong>Bidirectional Motion Control:</strong> FAN8100N H-bridge enables forward and reverse motor operation.</li>
+<li><strong>Regulated Logic Power:</strong> LM7805 provides a stable 5 V supply for control electronics.</li>
+<li><strong>Electrical Protection:</strong> Fast-acting fuse protects the subsystem from overcurrent conditions.</li>
+<li><strong>Future Closed-Loop Capability:</strong> Encoder feedback can be utilized for speed regulation and position control algorithms.</li>
+</ul>
+<h3 id="design-rationale">Design Rationale</h3>
+<p>The Motor Driver Subsystem was designed to provide a reliable and cost-effective solution for controlling the robotic platform's drive motors. The encoder-equipped gear motors were selected because they offer sufficient torque while enabling feedback-based control. The PIC18F57Q43 Curiosity Nano provides an accessible development platform for handling motor control and encoder inputs. The FAN8100N supplies efficient bidirectional motor drive functionality, while the LM7805 ensures stable operation of logic devices. Together, these components create a subsystem capable of supporting both current motor control requirements and future closed-loop control implementations.</p>
+<h3 id="cost-summary">Cost Summary</h3>
+<p>The total estimated cost of the Motor Driver Subsystem is $32.70, but all the parts were provided thorugh the class supplies. Most of the subsystem cost is associated with the two encoder-equipped DC gear motors and the microcontroller development board, which provide the core motion and control functionality. Supporting components such as the motor driver, voltage regulator, and fuse contribute minimal additional cost while significantly improving system reliability and safety.</p>
+<h2 id="bill-of-materials">Bill of Materials</h2>
+<p><em>Table 1: Bill of materials for the Motor Driver Subsystem.</em></p>
 <table>
 <thead>
 <tr>
@@ -1170,7 +1242,7 @@
 <td style="text-align: left;">LM7805CT/NOPB</td>
 <td style="text-align: left;"><a href="https://www.digikey.com/en/products/detail/texas-instruments/LM7805CT-NOPB/3901929">DigiKey</a></td>
 <td style="text-align: left;"><a href="https://www.digikey.com/en/products/detail/texas-instruments/LM7805CT-NOPB/3901929">datasheet on DigiKey page</a></td>
-<td style="text-align: left;">LM7805 U2</td>
+<td style="text-align: left;">U3</td>
 </tr>
 <tr>
 <td style="text-align: left;"></td>
@@ -1186,13 +1258,6 @@
 </tbody>
 </table>
 <p>Note: Setting it up as a table is nice because it is completely viewable without scaling issues. <ins>Downside</ins> is that you have to do the math.</p>
-<ul>
-<li>You could also import your BOM via a screenshot of the spreadsheet created BOM</li>
-</ul>
-<h2 id="bill-of-materials-example-as-image">Bill of Materials Example (as Image)</h2>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="BOM-Screenshot.png" data-desc-position="bottom"><img src="BOM-Screenshot.png" alt="Bill of Materials screenshot" width="2000"></a></p>
-<p><strong>Figure 2:</strong> Example Bill of Materials as a screenshot.</p>
-<p>As you can see, the text can be difficult to read without opening the image.</p>
 
 
 
