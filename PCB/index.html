@@ -899,7 +899,18 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Description">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Features
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Key Features">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1004,12 +1015,24 @@
 
 <h1 id="motor-drive-subsystem-pcb">Motor Drive Subsystem PCB</h1>
 <h2 id="description">Description</h2>
-<p>[Write what your PCB is here. For example: "This is a 2-layer PCB I designed in KiCad for controlling LEDs with an ATmega328P. It runs on 5V and is meant for beginners learning embedded electronics."]</p>
+<p>This is the custom PCB for the <strong>Motor Drive Subsystem</strong> of <strong>Project Open Field</strong>, a landscaping robot platform. The board is responsible for the robot's movement. It takes power from a single barrel-jack input, protects the circuit, regulates a 5 V logic supply, and drives two DC gear motors under the control of a PIC18F57Q43 microcontroller.</p>
+<p>The subsystem is built around a PIC18F57Q43 Curiosity Nano that sends direction commands to a FAN8100N dual H-bridge, allowing each motor to run forward or in reverse independently. The motors are equipped with magnetic encoders, so the board is ready for speed and position feedback as the project moves toward closed-loop control.</p>
+<p><strong>Designed with:</strong> KiCad</p>
+<hr>
+<h2 id="key-features">Key Features</h2>
+<ul>
+<li><strong>Dual motor drive:</strong> Independent forward and reverse control of two DC gear motors through a FAN8100N H-bridge.</li>
+<li><strong>Microcontroller-based control:</strong> PIC18F57Q43 Curiosity Nano handles motor commands and communication with the rest of the robot.</li>
+<li><strong>Encoder-ready:</strong> Designed to support the motors' integrated magnetic encoders for future speed regulation and position control.</li>
+<li><strong>Regulated logic power:</strong> An LM7805 regulator supplies a stable 5 V rail for the control electronics.</li>
+<li><strong>Overcurrent protection:</strong> A 2 A fast-acting fuse on the input protects the board and the power source.</li>
+<li><strong>Power switching and indication:</strong> An on-board switch controls power, and LEDs provide power and status indication.</li>
+<li><strong>Team interface connector:</strong> A ribbon connector links the board to the other subsystems for communication and shared power/ground.</li>
+</ul>
 <p><strong>Motor Drive PCB</strong> This PCB is for the Motor Driver Subsystem of the Landscaping Project Robot</p>
 <p><strong>Designed with:</strong> [KiCad ]</p>
 <hr>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://github.com/user-attachments/assets/f1145f9c-fdec-4e21-873b-94371d81a733" data-desc-position="bottom"><img width="1276" height="802" alt="image" src="https://github.com/user-attachments/assets/f1145f9c-fdec-4e21-873b-94371d81a733"></a> </p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://github.com/user-attachments/assets/32df1342-00ad-42fe-8f44-6f22c613ef0c" data-desc-position="bottom"><img width="1204" height="744" alt="image" src="https://github.com/user-attachments/assets/32df1342-00ad-42fe-8f44-6f22c613ef0c"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://github.com/user-attachments/assets/180f4a7e-e227-443c-844a-ab77d6a58426" data-desc-position="bottom"><img width="1152" height="1166" alt="image" src="https://github.com/user-attachments/assets/180f4a7e-e227-443c-844a-ab77d6a58426"></a></p>
 <h3 id="pcb-layout">PCB Layout</h3>
 <hr>
 <h2 id="specifications">Specifications</h2>
