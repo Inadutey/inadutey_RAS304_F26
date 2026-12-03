@@ -2,7 +2,24 @@
 
 ## Description
 
-[Write what your PCB is here. For example: "This is a 2-layer PCB I designed in KiCad for controlling LEDs with an ATmega328P. It runs on 5V and is meant for beginners learning embedded electronics."]
+This is the custom PCB for the **Motor Drive Subsystem** of **Project Open Field**, a landscaping robot platform. The board is responsible for the robot's movement. It takes power from a single barrel-jack input, protects the circuit, regulates a 5 V logic supply, and drives two DC gear motors under the control of a PIC18F57Q43 microcontroller.
+
+The subsystem is built around a PIC18F57Q43 Curiosity Nano that sends direction commands to a FAN8100N dual H-bridge, allowing each motor to run forward or in reverse independently. The motors are equipped with magnetic encoders, so the board is ready for speed and position feedback as the project moves toward closed-loop control.
+
+**Designed with:** KiCad
+
+---
+
+## Key Features
+
+- **Dual motor drive:** Independent forward and reverse control of two DC gear motors through a FAN8100N H-bridge.
+- **Microcontroller-based control:** PIC18F57Q43 Curiosity Nano handles motor commands and communication with the rest of the robot.
+- **Encoder-ready:** Designed to support the motors' integrated magnetic encoders for future speed regulation and position control.
+- **Regulated logic power:** An LM7805 regulator supplies a stable 5 V rail for the control electronics.
+- **Overcurrent protection:** A 2 A fast-acting fuse on the input protects the board and the power source.
+- **Power switching and indication:** An on-board switch controls power, and LEDs provide power and status indication.
+- **Team interface connector:** A ribbon connector links the board to the other subsystems for communication and shared power/ground.
+
 
 **Motor Drive PCB** This PCB is for the Motor Driver Subsystem of the Landscaping Project Robot
 
@@ -12,9 +29,7 @@
 
 ---
 
-<img width="1276" height="802" alt="image" src="https://github.com/user-attachments/assets/f1145f9c-fdec-4e21-873b-94371d81a733" /> 
-
-<img width="1204" height="744" alt="image" src="https://github.com/user-attachments/assets/32df1342-00ad-42fe-8f44-6f22c613ef0c" />
+<img width="1152" height="1166" alt="image" src="https://github.com/user-attachments/assets/180f4a7e-e227-443c-844a-ab77d6a58426" />
 
 ### PCB Layout
 
