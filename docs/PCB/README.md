@@ -31,8 +31,9 @@ The subsystem is built around a PIC18F57Q43 Curiosity Nano that sends direction 
 
 <img width="1152" height="1166" alt="image" src="https://github.com/user-attachments/assets/180f4a7e-e227-443c-844a-ab77d6a58426" />
 
-### PCB Layout
+### Updated PCB layout ( Breadboard)
 
+<img width="1606" height="1026" alt="image" src="https://github.com/user-attachments/assets/c154f5b4-5e55-4ae4-bf62-87c117be1560" />
 
 
 ---
