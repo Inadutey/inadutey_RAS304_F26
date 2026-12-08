@@ -25,8 +25,8 @@ On power-up, the firmware starts the microcontroller board and then responds to 
 | Motor A Reverse | RA0 | 42 | Output | FAN8100N REVERSEA (pin 12) |
 | Motor B Forward | RB0 | 39 | Output | FAN8100N FORWARDB (pin 2) |
 | Motor B Reverse | RA2 | 40 | Output | FAN8100N REVERSEB (pin 1) |
-| Status LED | RF3 | 28 | Output | Red LED D9 through 330 Ω resistor R9 |
-| MASTER signal (`MASTER_SIGNAL`) | RC7 | 19 | Input | Owen's MASTER board, through team ribbon connector |
+| Status LED | RF3 | 28 | Output | Red LED D9 through 10kΩ resistor R9 |
+| MASTER signal | RC7 | 19 | Input | Owen's MASTER board, through team ribbon connector |
 
 Pin assignments were verified against the schematic and the FAN8100N datasheet.
 
@@ -107,4 +107,5 @@ Testing confirmed that:
 | Test sequence runs but a motor doesn't move | Motor supply voltage, FAN8100N connections, motor wiring |
 | Motors don't respond to MASTER | MASTER signal pin, having the signals connect and communicate to the motors causing them to move |
 
-
+## Final image(Breadboard)
+<img width="1664" height="1022" alt="image" src="https://github.com/user-attachments/assets/a7af948a-d519-463e-84b9-0d168ed1f7df" />
