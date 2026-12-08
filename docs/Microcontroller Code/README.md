@@ -18,7 +18,6 @@ On power-up, the firmware starts the microcontroller board and then responds to 
 
 ## Pin Assignments
 
-| Function | PIC Pin | Direction | Connected To |
 | Function | PIC Pin | Nano Pin | Direction | Connected To |
 |---|---|---|---|---|
 | Motor A Forward | RA1 | 41 | Output | FAN8100N FORWARDA (pin 11) |
