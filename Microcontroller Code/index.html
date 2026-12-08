@@ -1131,6 +1131,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#final-imagebreadboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Final image(Breadboard)
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1247,8 +1258,8 @@
 | Motor A Reverse | RA0 | 42 | Output | FAN8100N REVERSEA (pin 12) |
 | Motor B Forward | RB0 | 39 | Output | FAN8100N FORWARDB (pin 2) |
 | Motor B Reverse | RA2 | 40 | Output | FAN8100N REVERSEB (pin 1) |
-| Status LED | RF3 | 28 | Output | Red LED D9 through 330 Ω resistor R9 |
-| MASTER signal (<code>MASTER_SIGNAL</code>) | RC7 | 19 | Input | Owen's MASTER board, through team ribbon connector |</p>
+| Status LED | RF3 | 28 | Output | Red LED D9 through 10kΩ resistor R9 |
+| MASTER signal | RC7 | 19 | Input | Owen's MASTER board, through team ribbon connector |</p>
 <p>Pin assignments were verified against the schematic and the FAN8100N datasheet.</p>
 <h2 id="master-board-interface">MASTER Board Interface</h2>
 <p>The MASTER controller sends a single digital signal to the PIC. The firmware polls it continuously in the main loop and debounces it by requiring two identical reads 5 ms apart.</p>
@@ -1348,6 +1359,8 @@
 </tr>
 </tbody>
 </table>
+<h2 id="final-imagebreadboard">Final image(Breadboard)</h2>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="https://github.com/user-attachments/assets/a7af948a-d519-463e-84b9-0d168ed1f7df" data-desc-position="bottom"><img width="1664" height="1022" alt="image" src="https://github.com/user-attachments/assets/a7af948a-d519-463e-84b9-0d168ed1f7df"></a></p>
 
 
 
