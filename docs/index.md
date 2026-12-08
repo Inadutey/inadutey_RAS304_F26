@@ -5,14 +5,14 @@ tags:
 - tag2
 ---
 <center>
-<font size= "6">(Mimi Nadutey) Datasheet</font><br>
+<font size= "6">Mimi Nadutey</font><br>
 as part of<br>
   
 <font size= "8"> Open Feild</font><br>
 for<br>
 <font size= "5"> Team 1 </font><br>
 
-**Submission: 08,31,2026**
+**Submission: 12,11,2026**
 </center>
 
 ## Introduction
@@ -21,7 +21,7 @@ for<br>
 
 ### Project Summary
 
-* Our team's objective is to develop a Floor Mapping Robot that utilizes microcontroller-based technology to provide efficient and reliable mapping capabilities for homeowners, facility managers, and construction professionals. My primary contribution to this project is the Motor Drive Subsystem, which is responsible for controlling the movement and mobility of the robot.
+* Our Project is called Project open field. Our team's objective is to develop a Floor Mapping Robot that utilizes microcontroller-based technology to provide efficient and reliable mapping capabilities for homeowners, facility managers, and construction professionals. My primary contribution to this project is the Motor Drive Subsystem, which is responsible for controlling the movement and mobility of the robot.
 
 **Mission Statements**
 * Expand our understanding of mechatronic system design through hands-on engineering experience. Develop a solution that is both efficient and practical while strengthening teamwork, communication, and problem-solving skills. Successfully complete a project from concept to implementation while exploring innovative technologies and design approaches.
@@ -30,4 +30,6 @@ for<br>
 
 ### My Contribution
 
-* Thorough this project I help contribute to group meeting note taking, Motor Driver Subsystem, and class assignments. I make sure to help out with ideas and group work and discussions. 
+* Thorough this project I help contribute to group meeting note taking, Motor Driver Subsystem, and class assignments. I make sure to help out with ideas and group work and discussions.
+* We have all divided up the team assignments and worked on developing our parts, planning, and connecting board communication.
+
