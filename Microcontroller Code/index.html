@@ -1251,15 +1251,61 @@
 </tbody>
 </table>
 <h2 id="pin-assignments">Pin Assignments</h2>
-<p>| Function | PIC Pin | Direction | Connected To |
-| Function | PIC Pin | Nano Pin | Direction | Connected To |
-|---|---|---|---|---|
-| Motor A Forward | RA1 | 41 | Output | FAN8100N FORWARDA (pin 11) |
-| Motor A Reverse | RA0 | 42 | Output | FAN8100N REVERSEA (pin 12) |
-| Motor B Forward | RB0 | 39 | Output | FAN8100N FORWARDB (pin 2) |
-| Motor B Reverse | RA2 | 40 | Output | FAN8100N REVERSEB (pin 1) |
-| Status LED | RF3 | 28 | Output | Red LED D9 through 10kΩ resistor R9 |
-| MASTER signal | RC7 | 19 | Input | Owen's MASTER board, through team ribbon connector |</p>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>PIC Pin</th>
+<th>Nano Pin</th>
+<th>Direction</th>
+<th>Connected To</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Motor A Forward</td>
+<td>RA1</td>
+<td>41</td>
+<td>Output</td>
+<td>FAN8100N FORWARDA (pin 11)</td>
+</tr>
+<tr>
+<td>Motor A Reverse</td>
+<td>RA0</td>
+<td>42</td>
+<td>Output</td>
+<td>FAN8100N REVERSEA (pin 12)</td>
+</tr>
+<tr>
+<td>Motor B Forward</td>
+<td>RB0</td>
+<td>39</td>
+<td>Output</td>
+<td>FAN8100N FORWARDB (pin 2)</td>
+</tr>
+<tr>
+<td>Motor B Reverse</td>
+<td>RA2</td>
+<td>40</td>
+<td>Output</td>
+<td>FAN8100N REVERSEB (pin 1)</td>
+</tr>
+<tr>
+<td>Status LED</td>
+<td>RF3</td>
+<td>28</td>
+<td>Output</td>
+<td>Red LED D9 through 10kΩ resistor R9</td>
+</tr>
+<tr>
+<td>MASTER signal</td>
+<td>RC7</td>
+<td>19</td>
+<td>Input</td>
+<td>Owen's MASTER board, through team ribbon connector</td>
+</tr>
+</tbody>
+</table>
 <p>Pin assignments were verified against the schematic and the FAN8100N datasheet.</p>
 <h2 id="master-board-interface">MASTER Board Interface</h2>
 <p>The MASTER controller sends a single digital signal to the PIC. The firmware polls it continuously in the main loop and debounces it by requiring two identical reads 5 ms apart.</p>
