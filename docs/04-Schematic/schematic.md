@@ -36,7 +36,7 @@ This subsystem satisfies the needed product requirements by providing precise co
 
 
 
-<img width="1860" height="1248" alt="image" src="https://github.com/user-attachments/assets/8e1c7743-1476-4ab7-adb5-f89bf4f0e42e" />
+<img width="1246" height="846" alt="image" src="https://github.com/user-attachments/assets/d7693d24-6a04-4bdd-a03e-abbb0ec765e1" />
 
 
 
