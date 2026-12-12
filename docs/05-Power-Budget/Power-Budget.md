@@ -15,5 +15,6 @@ The power budget serves as a reference for selecting compatible electrical compo
 
 The following diagram illustrates the power budget calculations and electrical requirements for the motor driver subsystem.
 
-<img width="700" alt="Motor Subsystem Power Budget" src="https://github.com/user-attachments/assets/4427ef44-1b63-4026-82e4-ba093d05340c" />
+<img width="1302" height="1204" alt="image" src="https://github.com/user-attachments/assets/a81b049e-9d42-4168-ab8f-5ce553f66544" />
+
 
