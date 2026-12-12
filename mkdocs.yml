@@ -17,7 +17,7 @@ theme:
   features:
     - navigation.tabs
     - navigation.tabs.sticky
-    - toc.follow
+    - toc.follow    
     - navigation.top
     - navigation.path
     - navigation.indexes
@@ -27,20 +27,6 @@ theme:
 #    - navigation.sections
 #    - navigation.expand
 #    - navigation.instant # doesn't work that well
-
-nav:
-  - Welcome: index.md
-  - Final reflection: Reflection.md
-  - 01 Block Diagram: 01-Block-Diagram/index.md
-  - 02 Component Selection: 02-Component-Selection/index.md
-  - 03 BOM: 03-BOM/BOM.md
-  - 04 Schematic: 04-Schematic/index.md
-  - 05 Power Budget: 05-Power-Budget/index.md
-  - Appendix: Appendix/index.md
-  - Hardware V2.0: Hardware V2.0/index.md
-  - Microcontroller Code: Microcontroller Code/index.md
-  - PCB: PCB/index.md
-  - Resources: resources/index.md
 
 markdown_extensions:
   - attr_list #add attributes using curly brackets to images, see https://squidfunk.github.io/mkdocs-material/reference/images/
@@ -59,21 +45,21 @@ draft_docs: |
   **/*_unpublished.md
   **/*_draft.md
   **/*_draft**
-
+  
 plugins:
   - search
   - glightbox # allow resize images, see https://squidfunk.github.io/mkdocs-material/reference/images/
 
 extra_css:
-  - stylesheets/extra.css
+  - stylesheets/extra.css  
 
 extra_javascript:
  - javascripts/mathjax.js
  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
-
+    
 not_in_nav: |
   static
-
+  
 copyright: "Copyright &copy; 2025 team-name-here"
 
 extra:
@@ -81,4 +67,5 @@ extra:
   social:
     - icon: fontawesome/regular/file-code
       link: /2025_fall
-      name: 2023 Site
+      name: 2023 Site    
+
