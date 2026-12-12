@@ -1,0 +1,77 @@
+﻿Power Budget ,,,,,,,
+Team Number:,101,,,,,,
+Project Name:,Open Field,,,,,,
+Team Member Names:,Mimi Nadutey,,,,,,
+Version:,1,,,,,,
+,,,,,,,
+"A. List ALL major components (active devices, integrated circuits, etc.) except for power sources, voltage regulators, resistors, capacitors, or passive elements",,,,,,,
+All Major Components,Component Name,Part Number,Supply Voltage Range,Qty.,Absolute Maximum Current (mA),"Total Current
+(mA)",Unit
+,DRV8833 Dual H-Bridge Motor Driver (KOOBOOK module),DRV8833,+2.7V - 10.8V,1,5,5,mA
+,Left/Right DC Motor (BOJACK Type 130),EK1450 (Type 130),+3V - 6V,2,1000,2000,mA
+,Microcontroller / logic (PLACEHOLDER - not in your list),(enter part number),+5V,1,100,100,mA
+,,,,,,,
+"+6V Battery Rail (Motor Supply, VM)",Component Name,Part Number,Supply Voltage Range,Qty.,Absolute Maximum Current (mA),"Total Current
+(mA)",Unit
+,DRV8833 Dual H-Bridge Motor Driver,DRV8833,+2.7V - 10.8V,1,5,5,mA
+,Left/Right DC Motor (BOJACK Type 130),EK1450 (Type 130),+3V - 6V,2,1000,2000,mA
+,,,,,,0,mA
+,,,Subtotal,,,2005,mA
+,,,Safety Margin,,,25%,
+,,,Total Current Required on +6V Rail,,,2506.25,mA
+,,,,,,,
+Regulator,None - motors/driver run directly from battery (6V nominal),N/A,+6V (battery direct),,,,mA
+,Total Current Capability of +6V Rail = battery limit (see Power Source 1),,,,,4000,mA
+,,,,,,,
++5V Power Rail,Component Name,Part Number,"Supply
+Voltage
+Range",Qty.,"Absolute
+Maximum
+Current (mA)","Total
+Current
+(mA)",Unit
+,Microcontroller / logic (PLACEHOLDER),(enter part number),+5V,1,100,100,mA
+,,,,,,0,mA
+,,,Subtotal,,,100,mA
+,,,Safety Margin,,,25%,
+,,,Total Current Required on +5V Rail,,,125,mA
+,,,,,,,
+Regulator,"+5V LDO Regulator (Microchip, SOT-23-5)",MIC5219-5.0YM5 (assumed - confirm vs. your product link),+2.5V - 12V,1,500,500,mA
+,Total Remaining Current Available on +5V Rail,,,,,375,mA
+,,,,,,,
+External Power Source 1,Component Name,Part Number,"Supply
+Voltage
+Range",Output Voltage,"Absolute
+Maximum
+Current (mA)","Total
+Current
+(mA)",Unit
+Power Source 1 Selection,"Battery pack, 5x AA NiMH (ASSUMED)",(enter pack part number),N/A (battery),+6V nominal,4000,4000,mA
+,,,,,,,
+Power Rails Connected to External Power Source 1,+6V motor rail (DRV8833 + 2 motors),N/A,+2.7V - 6V,1,2506.25,2506.25,mA
+,+5V LDO regulator,MIC5219-5.0YM5,+2.5V - 12V,1,500,500,mA
+Total Remaining Current Available on External Power Source 1,,,,,,993.75,mA
+,,,,,,,
+External Power Source 2,Component Name,Part Number,"Supply
+Voltage
+Range",Output Voltage,"Absolute
+Maximum
+Current (mA)","Total
+Current
+(mA)",Unit
+Power Source 2 Selection,Not used (no negative rail in this design),N/A,N/A,N/A,0,0,mA
+,,,,,,,
+Calculated Battery Life,,,,,,,
+,Component Name,Part Number,"Supply
+Voltage
+Range",,"Capacity
+(mAh)","Required
+By
+Regulators",
+,"Battery pack, 5x AA NiMH (ASSUMED)",(enter pack part number),+6V,,2000,2631.25,
+,,,,,Battery Life,0.76,"hours (worst case, all loads at max)"
+,,,,,,,
+Notes:,,,,,,,
+"External Supply Voltage should be determined by the dropout voltage for highest-voltage regulator (e.g., +14V for a +12V regulator).",,,,,,,
+"If you have multiple units in your design (e.g., a base unit and remote unit) then you need a separate power budget for each unit",,,,,,,
+"ASSUMPTIONS (verify): (1) Selected parts = DRV8833 + BOJACK Type 130 motors + Microchip 5V LDO. (2) BOJACK motors have no datasheet; 1000 mA each is the DRV8833 continuous per-channel limit, not a measured stall current. (3) DRV8833 quiescent current of 5 mA is a conservative estimate. (4) 5V LDO part number MIC5219-5.0YM5 (500 mA, SOT-23-5) is a guess; check against your link. (5) Microcontroller row is a 100 mA placeholder. (6) Battery: 5x AA NiMH, 6V, 2000 mAh, 4000 mA max (2C) is assumed. (7) Battery life = 2000 / (2506.25 + 125). (8) DRV8833 VM range is 2.7-10.8V, so 6V is OK, but the motors are rated max 6V.",,,,,,,
