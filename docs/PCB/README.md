@@ -37,9 +37,7 @@ The subsystem is built around a PIC18F57Q43 Curiosity Nano that sends direction 
 
 
 ---
+### Final Code
+[Motor driver code](https://docs.google.com/document/d/136r8nRchcWCZD-_I6G8N8wtLlH23gcVth2yY_r8IQ3w/edit?tab=t.0)
 
-## Specifications
 
-- **Board size:** [e.g. 50 mm x 30 mm]
-- **Layers:** [e.g. 2]
-- **Voltage:** [e.g. 5V]
